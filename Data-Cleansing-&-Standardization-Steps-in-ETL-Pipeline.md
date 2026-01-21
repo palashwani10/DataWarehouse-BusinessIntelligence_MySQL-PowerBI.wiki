@@ -45,6 +45,6 @@ Ensures complete, clean dimension tables
 While creating dimensions:
 > * Use SELECT DISTINCT
 > * Replace missing names with generated defaults:
-> * Hub_(<id>)
-> * Picker_(<id>)
-> * Rider_(<id>)
+> * Hub_id
+> * Picker_id
+> * Rider_id
